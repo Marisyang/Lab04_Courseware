@@ -1,0 +1,12 @@
+数据结构 · 栈与队列 | adaptive_v1 | points=4 frames=2310 seconds=77 QA=15 warnings=1 failures=4 elapsed=1.233 ms
+coverage pass 
+fidelity pass 
+reading_speed warn 延长讲解时间，保留全文
+quiz_validity fail 检查练习
+duration_budget pass 
+game_usable pass 
+extract_problems fail 无效条目禁止导出
+unique_options fail 删除重复选项并人工确认
+video_game_alignment fail 补齐同源关卡
+unique_titles pass 
+exit=2

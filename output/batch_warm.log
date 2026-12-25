@@ -1,0 +1,16 @@
+[
+  {
+    "input": "stack_queue.md",
+    "cache_hit": true,
+    "elapsed_seconds": 0.268,
+    "video_sha256": "46f6e4a0d5af41698215246030fa5c81206d62ca263d5441f48e8e5cd8d401bf",
+    "size_bytes": 4067088
+  },
+  {
+    "input": "media_color.md",
+    "cache_hit": true,
+    "elapsed_seconds": 0.219,
+    "video_sha256": "54a9276f9192d317b85dbf7a8ebde52d6aae25f4e4f1c0637204c8eba971dc0d",
+    "size_bytes": 4256074
+  }
+]

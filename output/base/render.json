@@ -1,0 +1,22 @@
+{
+  "job_id": "46a805893c",
+  "elapsed_seconds": 13.884,
+  "size_bytes": 2631724,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "nb_frames": "2310"
+      }
+    ],
+    "format": {
+      "duration": "77.000000",
+      "size": "2631724"
+    }
+  },
+  "status": "done"
+}

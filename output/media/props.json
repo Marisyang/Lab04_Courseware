@@ -1,0 +1,199 @@
+{
+  "title": "数字媒体 · 图像颜色基础",
+  "fps": 30,
+  "points": [
+    {
+      "id": "p1",
+      "title": "RGB：屏幕颜色",
+      "summary": "RGB 使用红、绿、蓝三个光通道进行加色混合，常见于显示器和手机屏幕。三个通道亮度都达到最大时形成白色，全部为零时形成黑色。",
+      "pitfall": "将屏幕发光与印刷油墨混色混为一谈。",
+      "objective": "判断RGB通道混合结果",
+      "example": "显示器的红、绿、蓝子像素共同发光。",
+      "quiz": {
+        "question": "RGB三个通道均为255时，显示什么颜色？",
+        "options": [
+          "黑色",
+          "白色",
+          "红色",
+          "蓝色"
+        ],
+        "answer": 1,
+        "explanation": "三种光通道达到最大亮度，形成白色。"
+      },
+      "source": "media_color.md"
+    },
+    {
+      "id": "p2",
+      "title": "CMYK：印刷颜色",
+      "summary": "CMYK 是青、品红、黄、黑四种印刷色版，依靠吸收部分光线表现颜色。屏幕颜色转换到印刷色域时，可能产生颜色变化，因此需要校样。",
+      "pitfall": "认为屏幕上的任何颜色都能完全印出来。",
+      "objective": "区分显示与印刷色彩模式",
+      "example": "海报送印前查看印刷校样。",
+      "quiz": {
+        "question": "准备四色印刷文件时通常应关注哪种色彩模式？",
+        "options": [
+          "RGB",
+          "灰度",
+          "CMYK",
+          "HSV"
+        ],
+        "answer": 2,
+        "explanation": "四色印刷常用CMYK色版。"
+      },
+      "source": "media_color.md"
+    },
+    {
+      "id": "p3",
+      "title": "分辨率：像素数量",
+      "summary": "数字图像由像素组成，像素尺寸常写成宽度乘以高度。图像文件包含的像素数量决定可以记录多少空间采样信息，但不单独决定输出印刷尺寸与画质。",
+      "pitfall": "只看分辨率就断定图像一定更清晰。",
+      "objective": "计算图像像素总数",
+      "example": "1920乘1080的画面有2073600个像素。",
+      "quiz": {
+        "question": "宽100、高50像素的图像共有多少像素？",
+        "options": [
+          "150",
+          "50",
+          "100",
+          "5000"
+        ],
+        "answer": 3,
+        "explanation": "像素数量等于宽乘高，即100乘50。"
+      },
+      "source": "media_color.md"
+    },
+    {
+      "id": "p4",
+      "title": "Alpha：透明度",
+      "summary": "Alpha 通道用于表示每个像素的透明程度，常见于需要叠加的图形素材。归一化Alpha为0代表完全透明，为1代表完全不透明，中间值表示半透明。",
+      "pitfall": "把透明度与颜色亮度当成同一个量。",
+      "objective": "辨析透明和不透明",
+      "example": "带透明背景的PNG图标叠在照片上。",
+      "quiz": {
+        "question": "归一化Alpha为0表示什么？",
+        "options": [
+          "完全透明",
+          "完全不透明",
+          "白色",
+          "黑色"
+        ],
+        "answer": 0,
+        "explanation": "Alpha为0时该像素完全透明。"
+      },
+      "source": "media_color.md"
+    }
+  ],
+  "storyboard": [
+    {
+      "kind": "intro",
+      "point_id": null,
+      "title": "",
+      "text": "",
+      "seconds": 4,
+      "frames": 120,
+      "chars": 0,
+      "cps": 0.0,
+      "intent": "引入目标"
+    },
+    {
+      "kind": "concept",
+      "point_id": "p1",
+      "title": "RGB：屏幕颜色",
+      "text": "RGB 使用红、绿、蓝三个光通道进行加色混合，常见于显示器和手机屏幕。三个通道亮度都达到最大时形成白色，全部为零时形成黑色。\n将屏幕发光与印刷油墨混色混为一谈。\n判断RGB通道混合结果\n显示器的红、绿、蓝子像素共同发光。",
+      "seconds": 22,
+      "frames": 660,
+      "chars": 106,
+      "cps": 4.82,
+      "intent": "解释与辨析"
+    },
+    {
+      "kind": "quiz",
+      "point_id": "p1",
+      "title": "RGB：屏幕颜色",
+      "text": "RGB三个通道均为255时，显示什么颜色？",
+      "seconds": 13,
+      "frames": 390,
+      "chars": 21,
+      "cps": 1.62,
+      "intent": "练习与反馈"
+    },
+    {
+      "kind": "concept",
+      "point_id": "p2",
+      "title": "CMYK：印刷颜色",
+      "text": "CMYK 是青、品红、黄、黑四种印刷色版，依靠吸收部分光线表现颜色。屏幕颜色转换到印刷色域时，可能产生颜色变化，因此需要校样。\n认为屏幕上的任何颜色都能完全印出来。\n区分显示与印刷色彩模式\n海报送印前查看印刷校样。",
+      "seconds": 21,
+      "frames": 630,
+      "chars": 103,
+      "cps": 4.9,
+      "intent": "解释与辨析"
+    },
+    {
+      "kind": "quiz",
+      "point_id": "p2",
+      "title": "CMYK：印刷颜色",
+      "text": "准备四色印刷文件时通常应关注哪种色彩模式？",
+      "seconds": 13,
+      "frames": 390,
+      "chars": 21,
+      "cps": 1.62,
+      "intent": "练习与反馈"
+    },
+    {
+      "kind": "concept",
+      "point_id": "p3",
+      "title": "分辨率：像素数量",
+      "text": "数字图像由像素组成，像素尺寸常写成宽度乘以高度。图像文件包含的像素数量决定可以记录多少空间采样信息，但不单独决定输出印刷尺寸与画质。\n只看分辨率就断定图像一定更清晰。\n计算图像像素总数\n1920乘1080的画面有2073600个像素。",
+      "seconds": 23,
+      "frames": 690,
+      "chars": 114,
+      "cps": 4.96,
+      "intent": "解释与辨析"
+    },
+    {
+      "kind": "quiz",
+      "point_id": "p3",
+      "title": "分辨率：像素数量",
+      "text": "宽100、高50像素的图像共有多少像素？",
+      "seconds": 13,
+      "frames": 390,
+      "chars": 20,
+      "cps": 1.54,
+      "intent": "练习与反馈"
+    },
+    {
+      "kind": "concept",
+      "point_id": "p4",
+      "title": "Alpha：透明度",
+      "text": "Alpha 通道用于表示每个像素的透明程度，常见于需要叠加的图形素材。归一化Alpha为0代表完全透明，为1代表完全不透明，中间值表示半透明。\n把透明度与颜色亮度当成同一个量。\n辨析透明和不透明\n带透明背景的PNG图标叠在照片上。",
+      "seconds": 23,
+      "frames": 690,
+      "chars": 111,
+      "cps": 4.83,
+      "intent": "解释与辨析"
+    },
+    {
+      "kind": "quiz",
+      "point_id": "p4",
+      "title": "Alpha：透明度",
+      "text": "归一化Alpha为0表示什么？",
+      "seconds": 12,
+      "frames": 360,
+      "chars": 15,
+      "cps": 1.25,
+      "intent": "练习与反馈"
+    },
+    {
+      "kind": "outro",
+      "point_id": null,
+      "title": "",
+      "text": "",
+      "seconds": 5,
+      "frames": 150,
+      "chars": 0,
+      "cps": 0.0,
+      "intent": "回顾"
+    }
+  ],
+  "frames": 4470
+}

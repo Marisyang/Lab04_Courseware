@@ -1,0 +1,281 @@
+{
+  "title": "数据结构 · 栈与队列",
+  "version": "adaptive_v1",
+  "knowledge": {
+    "points": [
+      {
+        "id": "p1",
+        "title": "栈：后进先出",
+        "summary": "栈只允许在栈顶插入和删除，遵循后进先出（LIFO）。入栈操作将元素放到栈顶，出栈操作取走最新加入的元素，常用于撤销操作的历史记录。",
+        "pitfall": "把后进先出记成先进先出。",
+        "objective": "判断栈的出栈顺序",
+        "example": "一叠盘子，最后放上的盘子最先拿走。",
+        "quiz": {
+          "question": "元素按1、2、3依次入栈，再全部出栈，出栈顺序是？",
+          "options": [
+            "1、2、3",
+            "3、2、1",
+            "1、3、2",
+            "3、1、2"
+          ],
+          "answer": 1,
+          "explanation": "最后进栈的3最先出栈，接着是2和1。"
+        },
+        "source": "stack_queue.md"
+      }
+    ]
+  },
+  "storyboard": [
+    {
+      "kind": "intro",
+      "point_id": null,
+      "title": "",
+      "text": "",
+      "seconds": 4,
+      "frames": 120,
+      "chars": 0,
+      "cps": 0.0,
+      "intent": "引入目标"
+    },
+    {
+      "kind": "concept",
+      "point_id": "p1",
+      "title": "栈：后进先出",
+      "text": "栈只允许在栈顶插入和删除，遵循后进先出（LIFO）。入栈操作将元素放到栈顶，出栈操作取走最新加入的元素，常用于撤销操作的历史记录。\n把后进先出记成先进先出。\n判断栈的出栈顺序\n一叠盘子，最后放上的盘子最先拿走。",
+      "seconds": 21,
+      "frames": 630,
+      "chars": 102,
+      "cps": 4.86,
+      "intent": "解释与辨析"
+    },
+    {
+      "kind": "quiz",
+      "point_id": "p1",
+      "title": "栈：后进先出",
+      "text": "元素按1、2、3依次入栈，再全部出栈，出栈顺序是？",
+      "seconds": 16,
+      "frames": 480,
+      "chars": 25,
+      "cps": 1.56,
+      "intent": "练习与反馈"
+    },
+    {
+      "kind": "outro",
+      "point_id": null,
+      "title": "",
+      "text": "",
+      "seconds": 5,
+      "frames": 150,
+      "chars": 0,
+      "cps": 0.0,
+      "intent": "回顾"
+    }
+  ],
+  "video": {
+    "frames": 1380,
+    "est_seconds": 46.0
+  },
+  "game": {
+    "type": "quiz_rush",
+    "generated_by": "template",
+    "fallback": false,
+    "items": [
+      {
+        "id": "p1",
+        "title": "栈：后进先出",
+        "summary": "栈只允许在栈顶插入和删除，遵循后进先出（LIFO）。入栈操作将元素放到栈顶，出栈操作取走最新加入的元素，常用于撤销操作的历史记录。",
+        "question": "元素按1、2、3依次入栈，再全部出栈，出栈顺序是？",
+        "options": [
+          "1、2、3",
+          "3、2、1",
+          "1、3、2",
+          "3、1、2"
+        ],
+        "answer": 1,
+        "explanation": "最后进栈的3最先出栈，接着是2和1。"
+      }
+    ]
+  },
+  "qa": {
+    "checks": [
+      {
+        "id": "coverage",
+        "status": "pass",
+        "hint": ""
+      },
+      {
+        "id": "fidelity",
+        "status": "pass",
+        "hint": ""
+      },
+      {
+        "id": "reading_speed",
+        "status": "pass",
+        "hint": ""
+      },
+      {
+        "id": "quiz_validity",
+        "status": "pass",
+        "hint": ""
+      },
+      {
+        "id": "duration_budget",
+        "status": "pass",
+        "hint": ""
+      },
+      {
+        "id": "game_usable",
+        "status": "pass",
+        "hint": ""
+      },
+      {
+        "id": "extract_problems",
+        "status": "pass",
+        "hint": ""
+      },
+      {
+        "id": "unique_options",
+        "status": "pass",
+        "hint": ""
+      },
+      {
+        "id": "video_game_alignment",
+        "status": "pass",
+        "hint": ""
+      },
+      {
+        "id": "unique_titles",
+        "status": "pass",
+        "hint": ""
+      }
+    ],
+    "score": 100,
+    "warned": 0,
+    "failed": 0
+  },
+  "iterations": [
+    {
+      "round": 0,
+      "score": 95,
+      "checks": [
+        {
+          "id": "coverage",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "fidelity",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "reading_speed",
+          "status": "warn",
+          "hint": "延长讲解时间，保留全文"
+        },
+        {
+          "id": "quiz_validity",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "duration_budget",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "game_usable",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "extract_problems",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "unique_options",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "video_game_alignment",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "unique_titles",
+          "status": "pass",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "action": "根据 reading_speed 重新分配时长；保留要点、易错、目标和例子",
+      "score": 100,
+      "checks": [
+        {
+          "id": "coverage",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "fidelity",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "reading_speed",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "quiz_validity",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "duration_budget",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "game_usable",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "extract_problems",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "unique_options",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "video_game_alignment",
+          "status": "pass",
+          "hint": ""
+        },
+        {
+          "id": "unique_titles",
+          "status": "pass",
+          "hint": ""
+        }
+      ]
+    }
+  ],
+  "stages": {
+    "parse": 1.31,
+    "extract": 0.001,
+    "storyboard": 0.053,
+    "game_script": 0.01,
+    "quality_gate": 0.026,
+    "repair": 0.042,
+    "video_script": 0.004
+  },
+  "elapsed_ms": 1.465
+}

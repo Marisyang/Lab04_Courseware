@@ -1,0 +1,32 @@
+{
+  "source": "output/stack/props.json",
+  "method": "Pillow parameterized animation + FFmpeg",
+  "fps_input": 8,
+  "fps_output": 30,
+  "scenes": [
+    "intro progress",
+    "stack push/pop diagram"
+  ],
+  "duration": 25,
+  "render_seconds": 10.201,
+  "size_bytes": 616872,
+  "reference_size_bytes": 738508,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1280,
+        "height": 720,
+        "nb_read_frames": "750"
+      }
+    ],
+    "format": {
+      "duration": "25.000000",
+      "size": "616872"
+    }
+  },
+  "offline": true,
+  "narration": "none",
+  "blind_review": "pending"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "mode": "courseware_game",
+    "bytes": 7942,
+    "inline_scripts": 1,
+    "external": 0,
+    "items": 4,
+    "answers_visible": "yes: embedded JSON",
+    "mobile_css": true,
+    "test": "PASS (Node DOM test double; real browser not available)"
+  },
+  {
+    "mode": "match_game",
+    "bytes": 7938,
+    "inline_scripts": 1,
+    "external": 0,
+    "items": 4,
+    "answers_visible": "yes: embedded JSON",
+    "mobile_css": true,
+    "test": "PASS (Node DOM test double; real browser not available)"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "scope": "Node simulated DOM/canvas/pointer events; not real browser",
+  "questions": 4,
+  "viewport_css_width": 440,
+  "checks": [
+    "drag correct choices",
+    "score",
+    "restart",
+    "accessible buttons",
+    "no external HTML resources"
+  ]
+}
